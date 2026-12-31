@@ -1,0 +1,44 @@
+name: inject-dark
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: inject-dark
+  cancel-in-progress: false
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - name: inject darkfix script
+        run: |
+          python3 - <<'PY'
+          import os
+          TAG = '<script src="/jannat-v3/assets/jn-darkfix.js" defer></script>'
+          n = 0; c = 0
+          for dp, dn, fn in os.walk('.'):
+              if '.git' in dp.split(os.sep) or '.github' in dp.split(os.sep): continue
+              for f in fn:
+                  if not f.endswith('.html'): continue
+                  p = os.path.join(dp, f); n += 1
+                  s = open(p, encoding='utf-8', errors='ignore').read()
+                  if 'jn-darkfix.js' in s or '</body>' not in s: continue
+                  s = s.replace('</body>', TAG + '</body>', 1)
+                  open(p, 'w', encoding='utf-8').write(s); c += 1
+          print('html', n, 'injected', c)
+          PY
+      - name: commit
+        run: |
+          git config user.name "dark-bot"; git config user.email "dark-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "قاعدة الكروت الغامقة: نص فاتح على أي بلوك غامق + أرقام عربية في الشريط" || echo nothing
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: .}
+      - uses: actions/deploy-pages@v4

@@ -88,3 +88,8 @@ html body main main,html body main main *,html[data-sys] body main main,html[dat
 html body main main .muted,html body main main small,html body main main .k,html body main main .sub,html body main main .cd{color:#4a3f31!important}
 html body main main .btn,html body main main button,html body main main .jnd-t,html body main main .clock,html body main main .h{color:#241d14!important}
 html body main main svg,html body main main svg *{stroke:currentColor}
+
+/* قاعدة الكروت الغامقة: أي عنصر عليه .jn-on-dark نصه فاتح */
+.jn-on-dark,.jn-on-dark *{color:#f5efe2!important}
+.jn-on-dark a{color:#f7e6b8!important}
+.jn-on-dark .muted,.jn-on-dark small,.jn-on-dark .k{color:#cfc3a8!important}
