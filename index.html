@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark" data-sys="full">
+<html data-build-stamp="2027-01-01T01:21+02:00" lang="ar" dir="rtl" data-theme="dark" data-sys="full">
 <head><link rel="icon" type="image/png" href="/jannat-v3/brand/jannat-v2/icon-192.png">
 <meta name="robots" content="noindex,follow"><meta name="build" content="20261231-032701-cadd1e4">
 <meta charset="utf-8">
@@ -1138,7 +1138,16 @@ ic();new MutationObserver(ic).observe(document.documentElement,{attributes:true,
 <link rel="stylesheet" href="vendor/aos-trim.css">
 <script src="vendor/aos.js" defer></script>
 <script src="vendor/jn-motion.js" defer></script>
-<script type="module" src="vendor/jn-live.js"></script>
+<script type="module" src="vendor/jn-live.js?v=20270101a"></script>
 
+
+<script id="nores-reset">(function(){var f=document.getElementById('q')||document.querySelector('.hero-search input');var nr=document.getElementById('nores');if(!nr)return;
+function sync(){var v=(f&&f.value||'').trim();if(!v){nr.hidden=true;return;}
+ var any=document.querySelector('#sections .card');if(!any){nr.hidden=true;return;}
+ var shown=[].some.call(document.querySelectorAll('#sections .card'),function(c){return c.offsetParent!==null;});
+ nr.hidden=shown;}
+document.addEventListener('input',function(e){if(f&&e.target===f)setTimeout(sync,120);},true);
+document.addEventListener('click',function(){setTimeout(sync,200);},true);
+window.addEventListener('pageshow',sync);setTimeout(sync,600);})();</script>
 </body>
 </html>
