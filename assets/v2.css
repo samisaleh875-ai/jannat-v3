@@ -166,9 +166,23 @@ body::before,body::after{display:none!important}
 .hbtn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;
  font-family:inherit;font-weight:800;font-size:1.04rem;line-height:1;text-decoration:none;border:1px solid transparent;
  transition:transform .15s ease,box-shadow .2s ease}
-.hbtn-p{background:linear-gradient(160deg,#f7dc90,#c9a24a);color:#1b1200;
+.hbtn-p{background:linear-gradient(160deg,#f7dc90,#c9a24a);color:#0d1730;
  box-shadow:0 14px 28px -14px rgba(233,196,111,.7),inset 0 1px 0 rgba(255,255,255,.55)}
-.hbtn-s{background:rgba(233,196,111,.10);color:#ffeec0;border-color:rgba(233,196,111,.45)}
+.hbtn-s{background:rgba(6,12,26,.94);color:#ffeec0;border-color:rgba(233,196,111,.60)}
 .hbtn:hover{transform:translateY(-1px)}
 @media(max-width:559px){.hero-copy{padding-bottom:132px!important}.hero-cta{gap:8px;margin-top:12px}.hbtn{min-height:46px;padding:0 18px;font-size:.98rem}}
 @media(min-width:760px){.hero-copy{padding-bottom:110px!important}}
+
+/* v4.1 — تباين الأزرار والنصوص على الصورة، وتوحيد شريط البحث */
+.hbtn-p{color:#0d1730!important;text-shadow:none!important;font-weight:800}
+.hbtn-s{background:rgba(6,12,26,.94)!important;color:#ffeec0!important;border-color:rgba(233,196,111,.60)!important;text-shadow:none!important}
+.hero-copy{position:relative;z-index:2}
+.hero-copy::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);
+ width:min(760px,94%);height:calc(100% - 120px);border-radius:22px;z-index:0;pointer-events:none;
+ background:radial-gradient(70% 80% at 50% 45%, rgba(3,7,16,.78) 0%, rgba(3,7,16,.62) 55%, rgba(3,7,16,0) 100%)}
+.hero-copy>*{position:relative;z-index:1}
+.hero-cta{position:relative;z-index:2}
+@media(min-width:560px){
+ .hero-search{position:absolute!important;bottom:16px!important;left:16px!important;right:16px!important;top:auto!important;max-width:900px;margin:0 auto}
+ .hero-copy{padding-bottom:104px!important}
+}
