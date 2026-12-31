@@ -71,3 +71,14 @@ html body .pband.pband .pback,html body .pband.pband .pcrumb,html body .pband.pb
 html body .sura-meta.sura-meta,html body .pcard.pcard{background:#fbf7ec!important;border:1px solid #d9cbaa!important;box-shadow:none!important}
 html body .sura-meta.sura-meta *,html body .pcard.pcard *{color:#241d14!important}
 html body .sura-meta.sura-meta .k,html body .sura-meta.sura-meta small{color:#5a4a33!important}
+
+/* ===== أولوية ١: أي نص على الورق = حبر غامق #241D14 (الذهبي للحدود والأزرار بس) ===== */
+html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,
+html body p,html body li,html body dd,html body dt,html body blockquote,
+html body .ptitle.ptitle,html body .psub.psub,html body .pcrumb.pcrumb,html body .pcrumb.pcrumb a,html body .pcrumb.pcrumb b,html body .pcrumb.pcrumb span,
+html body .ghead.ghead h2,html body .gsub.gsub,html body .card.card b,html body .card.card span,html body .card.card p,
+html body .sura-meta.sura-meta .k,html body small,html body .copy,html body .fnote,
+html[data-sys] body h1,html[data-sys] body h2,html[data-sys] body h3,html[data-sys] body p,html[data-sys] body li{color:#241d14!important}
+html body .psub.psub,html body .gsub.gsub,html body small,html body .pcrumb.pcrumb,html body .pcrumb.pcrumb span{color:#4a3f31!important}
+/* الذهبي يفضل في الأزرار واللينكات المميزة بس */
+html body .btn,html body .more-btn,html body a.pback{color:#2b2116!important}
