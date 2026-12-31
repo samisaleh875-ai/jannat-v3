@@ -1,6 +1,6 @@
 /* جَنَّةُ القُرْآن — نظام التصميم v2 (الباب ٢ + الباب ٦) */
-@font-face{font-family:'Cairo';src:url('/fonts/cairo-400.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:'Cairo';src:url('/fonts/cairo-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Cairo';src:url('/jannat-v3/assets/fonts/cairo-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Cairo';src:url('/jannat-v3/assets/fonts/cairo-600.woff2') format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:'Tajawal';src:url('/fonts/tajawal-700.woff2') format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:'Amiri';src:url('/fonts/amiri-400.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Scheherazade New';src:url('/fonts/scheherazade-400.woff2') format('woff2');font-weight:400;font-display:swap}
@@ -23,8 +23,8 @@
   --fs:18px;
 }
 html[data-theme="dark"]{
-  --bg:#101B17; --card:#17251F; --surface:#17251F; --txt:#EAF1EC; --muted:#A7B8AE; --muted-text:#B9C8BE; --line:#26402F;
-  --calm:#16241E; --ivory:#101B17; --white:#17251F; --shadow:0 2px 10px rgba(0,0,0,.4);
+  --bg:#050a18; --card:#0c152c; --surface:#0c152c; --txt:#EAF1EC; --muted:#A7B8AE; --muted-text:#B9C8BE; --line:rgba(251,191,36,.18);
+  --calm:#0a1428; --ivory:#050a18; --white:#0c152c; --shadow:0 2px 10px rgba(0,0,0,.4);
 }
 html[data-elder]{--fs:21px}
 html[data-fs="s"]{--fs:16px}

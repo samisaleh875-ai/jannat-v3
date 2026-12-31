@@ -16,7 +16,7 @@
     (document.documentElement.getAttribute('lang') || '').toLowerCase().indexOf('en') === 0;
   var label = isEn ? 'العربية' : 'English';
   var want = isEn ? 'ar' : 'en';
-  var MAP_URL = '/lang/pairs.json';
+  var MAP_URL = '/jannat-v3/lang/pairs.json';
 
   function norm(p) {
     var q = p.replace(/index\.html$/, '');

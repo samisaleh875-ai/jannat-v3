@@ -332,7 +332,7 @@
     if (window.CITIES && window.CITIES.length) return go();
     try {
       var sc = document.createElement('script');
-      sc.src = '/cities.js?v=1'; sc.onload = go; sc.onerror = go;
+      sc.src = '/jannat-v3/cities.js?v=1'; sc.onload = go; sc.onerror = go;
       document.head.appendChild(sc);
       setTimeout(go, 3000);
     } catch (e) { go(); }
