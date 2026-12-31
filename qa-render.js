@@ -1,6 +1,6 @@
 /* جَنَّة — بنك الأسئلة: كل الـ١٧٩ سؤالًا، بحث ومواضيع، ٢٠ في الشاشة وزر «المزيد» */
 (function(){
-  var PER=20, ALL=[], list=[], shown=0, TOPIC='all', Q='';
+  var PER=100000, ALL=[], list=[], shown=0, TOPIC='all', Q='';
   var LANG=(function(){try{var l=localStorage.getItem('jannat.lang')||localStorage.getItem('lg')||document.documentElement.lang||'ar';return String(l).slice(0,2).toLowerCase();}catch(e){return 'ar';}})();
   var AR_ONLY=(LANG!=='en');
   var AR='٠١٢٣٤٥٦٧٨٩';
