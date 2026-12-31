@@ -201,8 +201,8 @@
   function ready(fn) { if (document.readyState !== "loading") { fn(); } else { document.addEventListener("DOMContentLoaded", fn); } }
   ready(function () {
     var page = document.documentElement.getAttribute("data-page") || "";
-    fetch(HOME + "data/gates.json").then(function (r) { return r.json(); }).then(function (d) {
-      GATES = d.gates;
+    fetch(HOME + "assets/data/gates.json").then(function (r) { return r.json(); }).then(function (d) {
+      GATES = (d && Array.isArray(d.gates)) ? d.gates : [];
       // chrome from live markup
       var s = q("#strip-date"); if (s) { dates(s); }
       var st = q(".strip"); if (st) { window.addEventListener("scroll", function () { st.classList.toggle("hide", window.scrollY > 120); }, { passive: true }); }
@@ -218,7 +218,7 @@
               "<b>" + (c.name[L] || c.name.ar) + '</b><span class="sd">' + (c.desc[L] || c.desc.ar) + "</span></a>";
           }).join("");
         }).catch(function () {
-          g.innerHTML = GATES.map(function (x) {
+          g.innerHTML = (GATES || []).map(function (x) {
             return '<a class="gate" href="' + href(x.h) + '">' + '<span class="ic">' + icon(x.ic, 26) + "</span>" +
               "<b>" + x.t + '</b><span class="sd">' + x.d + "</span></a>";
           }).join("");
@@ -228,7 +228,7 @@
       I18N.onLang(function () { if (q("#gates")) { renderGates(); } I18N.apply(); });
       var subs = q("#subs");
       if (subs) {
-        var gate = GATES.filter(function (x) { return x.id === page; })[0];
+        var gate = (GATES || []).filter(function (x) { return x.id === page; })[0];
         if (gate) {
           subs.innerHTML = gate.subs.map(function (x) {
             var ready = x[1] && x[2] === "جاهز";
