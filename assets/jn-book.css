@@ -64,3 +64,10 @@ html body .pband,html[data-sys] body .pband{background:linear-gradient(180deg,#f
 html body .pband .pback,html body .pband .pcrumb,html body .pband .pcrumb a,html body .pband .pcrumb b,html body .pband .ptitle,html body .pband .psub{color:#2b2116!important}
 html body .pcard,html body .sura-meta,html[data-sys] body .pcard{background:#fbf7ec!important;border:1px solid #d9cbaa!important;color:#241d14!important;box-shadow:0 1px 0 rgba(120,96,60,.10)!important}
 html body .sura-meta *,html body .pcard *{color:#241d14!important}
+
+/* مضاعفة الكلاس عشان تغلب الأنماط المضمّنة في الصفحة (نفس الأهمية، أولوية أعلى) */
+html body .pband.pband{background:linear-gradient(180deg,#f3ecdb,#efe6d1)!important;border-bottom:1px solid #d9cbaa!important}
+html body .pband.pband .pback,html body .pband.pband .pcrumb,html body .pband.pband .pcrumb a,html body .pband.pband .pcrumb b,html body .pband.pband .ptitle,html body .pband.pband .psub{color:#2b2116!important}
+html body .sura-meta.sura-meta,html body .pcard.pcard{background:#fbf7ec!important;border:1px solid #d9cbaa!important;box-shadow:none!important}
+html body .sura-meta.sura-meta *,html body .pcard.pcard *{color:#241d14!important}
+html body .sura-meta.sura-meta .k,html body .sura-meta.sura-meta small{color:#5a4a33!important}
