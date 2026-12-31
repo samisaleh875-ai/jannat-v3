@@ -13,7 +13,9 @@
 <meta property="og:title" content="جَنَّةُ القُرءَانِ — موسوعة إسلامية شاملة">
 <meta property="og:description" content="مصحف كامل وتفسيره وحديثه وأذكاره ومواقيت الصلاة — مجانًا وبلا إعلانات.">
 <meta property="og:url" content="/">
-<meta property="og:image" content="/jannat-v3/assets/img/jannat-hero.png">
+<meta property="og:image" content="https://samisaleh875-ai.github.io/jannat-v3/assets/og/jannat-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:alt" content="جَنَّةُ القُرءَانِ — موسوعة إسلامية شاملة">
 <meta property="og:image:height" content="630">
@@ -21,7 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="جَنَّةُ القُرءَانِ — موسوعة إسلامية شاملة">
 <meta name="twitter:description" content="مصحف كامل وتفسيره وحديثه وأذكاره ومواقيت الصلاة — مجانًا وبلا إعلانات.">
-<meta name="twitter:image" content="/jannat-v3/assets/img/jannat-hero.png">
+<meta name="twitter:image" content="https://samisaleh875-ai.github.io/jannat-v3/assets/og/jannat-og.jpg">
 <link rel="preload" href="assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/amiri-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/hero-night.webp" as="image" type="image/webp" media="(prefers-color-scheme: dark)" fetchpriority="high">
@@ -271,6 +273,7 @@ try{
 </style>
 <link rel="stylesheet" href="/jannat-v3/assets/css/v3-design.css">
 <style id="jn-noemblem">.hero-emblem{display:none!important}</style>
+<style id="jn-hidegtoggle">.gtoggle{display:none!important}</style>
 </head>
 <body data-page="home">
 <header class="hdr" id="hdr">
@@ -453,21 +456,10 @@ try{
   <a href="/jannat-v3/qasas/">قصص الأنبياء</a>
  </div>
 </section>
-<section class="group" id="g3">
- <div class="ghead"><h2>العلم والعلماء</h2></div>
- <p class="gsub">موسوعة العلماء، موسوعة الشيوخ، والموسوعة الإسلامية.</p>
- <div class="grid">
-<a class="card sqcard gold" data-top="1" href="/jannat-v3/quran/" aria-label="القرآن الكريم" data-q="القرآن الكريم"><span class="cimg sq"><img src="assets/cards/v5/quran-kareem-400.webp" alt="" width="400" height="400" loading="eager" fetchpriority="high"></span><span class="cbody"><b>القرآن الكريم</b></span></a>
-<a class="card sqcard" data-top="1" href="/jannat-v3/tafsir/" aria-label="التفسير" data-q="التفسير"><span class="cimg sq"><img src="assets/cards/v5/tafsir-new-400.webp" alt="" width="400" height="400" loading="eager" fetchpriority="high"></span><span class="cbody"><b>التفسير</b></span></a>
-
-
-<a class="card sqcard" data-top="1" href="/jannat-v3/hadith/" aria-label="الحديث الشريف" data-q="الحديث الشريف"><span class="cimg sq"><img src="assets/cards/v5/hadith-400.webp" alt="" width="400" height="400" loading="eager" fetchpriority="high"></span><span class="cbody"><b>الحديث الشريف</b></span></a>
- </div>
-</section>
 <section class="group" id="g1">
  <div class="ghead"><h2>القرآن وعلومه</h2></div>
  <p class="gsub">المصحف بالرسم العثماني، التفسير، التجويد، القراءات، علوم القرآن، أسباب النزول، والقرّاء.</p>
- <div class="grid">
+ <div class="grid"><a class="card sqcard gold" data-top="1" href="/jannat-v3/quran/" aria-label="القرآن الكريم" data-q="القرآن الكريم"><span class="cimg sq"><img src="assets/cards/v5/quran-kareem-400.webp" alt="" width="400" height="400" loading="eager" fetchpriority="high"></span><span class="cbody"><b>القرآن الكريم</b></span></a><a class="card sqcard" data-top="1" href="/jannat-v3/tafsir/" aria-label="التفسير" data-q="التفسير"><span class="cimg sq"><img src="assets/cards/v5/tafsir-new-400.webp" alt="" width="400" height="400" loading="eager" fetchpriority="high"></span><span class="cbody"><b>التفسير</b></span></a><a class="card sqcard" data-top="1" href="/jannat-v3/hadith/" aria-label="الحديث الشريف" data-q="الحديث الشريف"><span class="cimg sq"><img src="assets/cards/v5/hadith-400.webp" alt="" width="400" height="400" loading="eager" fetchpriority="high"></span><span class="cbody"><b>الحديث الشريف</b></span></a>
 <a class="card sqcard gold" href="/jannat-v3/shuyukh/" aria-label="موسوعة الشيوخ" data-q="موسوعة الشيوخ"><span class="cimg sq"><img src="assets/cards/v5/shuyukh-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>موسوعة الشيوخ</b></span></a>
 <a class="card sqcard gold" data-top="1" href="/jannat-v3/ulama/" aria-label="موسوعة العلماء" data-q="موسوعة العلماء"><span class="cimg sq"><img src="assets/cards/v5/ulama-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>موسوعة العلماء</b></span></a>
 <a class="card sqcard" href="/jannat-v3/mawsu/" aria-label="الموسوعة الإسلامية" data-q="الموسوعة"><span class="cimg sq"><img src="assets/cards/v5/mawsu-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>الموسوعة</b></span></a>
@@ -477,8 +469,7 @@ try{
 <a class="card sqcard" data-top="1" href="/jannat-v3/ulum/" aria-label="علوم القرآن" data-q="علوم القرآن"><span class="cimg sq"><img src="assets/cards/v5/ulum-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>علوم القرآن</b></span></a>
 <a class="card sqcard" href="/jannat-v3/asbab/" aria-label="أسباب النزول" data-q="أسباب النزول"><span class="cimg sq"><img src="assets/cards/v5/asbab-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>أسباب النزول</b></span></a>
  </div>
-</section>
-<section class="group" id="g2">
+</section><section class="group" id="g2">
  <div class="ghead"><h2>الحديث والسيرة</h2></div>
  <p class="gsub">السيرة النبوية، الحديث الشريف، والمكتبة الإسلامية.</p>
  <div class="grid">
@@ -486,9 +477,17 @@ try{
 <a class="card sqcard" data-top="1" href="/jannat-v3/seera/" aria-label="السيرة" data-q="السيرة النبوية"><span class="cimg sq"><img src="assets/cards/v5/seera-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>السيرة النبوية</b></span></a>
 <a class="card sqcard" data-top="1" href="/jannat-v3/maktaba/" aria-label="المكتبة الإسلامية" data-q="المكتبة الإسلامية"><span class="cimg sq"><img src="assets/cards/v5/maktaba-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>المكتبة الإسلامية</b></span></a>
  </div>
-</section>
+</section><section class="group" id="g3">
+ <div class="ghead"><h2>العلم والعلماء</h2></div>
+ <p class="gsub">موسوعة العلماء، موسوعة الشيوخ، والموسوعة الإسلامية.</p>
+ <div class="grid">
 
-<section class="group" id="g4">
+
+
+
+
+ </div>
+</section><section class="group" id="g4">
  <div class="ghead"><h2>الفقه والفتوى</h2></div>
  <p class="gsub">الفقه الإسلامي، الفتاوى الموثقة، وجهات الفتوى الرسمية.</p>
  <div class="grid">
@@ -496,8 +495,7 @@ try{
 <a class="card sqcard" data-top="1" href="/jannat-v3/fatawa/" aria-label="فتاوى موثقة" data-q="فتاوى موثقة"><span class="cimg sq"><img src="assets/cards/v5/fatawa-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>فتاوى موثقة</b></span></a>
 <a class="card sqcard" href="/jannat-v3/fatwa/" aria-label="جهات الفتوى الرسمية" data-q="جهات الفتوى الرسمية"><span class="cimg sq"><img src="assets/cards/v5/fatwa-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>جهات الفتوى الرسمية</b></span></a>
  </div>
-</section>
-<section class="group" id="g5">
+</section><section class="group" id="g5">
  <div class="ghead"><h2>العبادة والأذكار</h2></div>
  <p class="gsub">أسماء الله الحسنى، والأذكار والأدعية.</p>
  <div class="grid">
@@ -505,6 +503,11 @@ try{
 <a class="card sqcard" data-top="1" href="/jannat-v3/adhkar/" aria-label="الأذكار" data-q="الأذكار والأدعية"><span class="cimg sq"><img src="assets/cards/v5/adhkar-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="cbody"><b>الأذكار والأدعية</b></span></a>
  </div>
 </section>
+
+
+
+
+
 <section class="group" id="g6" hidden>
  <div class="ghead"><h2>المزيد من الأقسام والصفحات</h2></div>
  <p class="gsub">42 قسمًا إضافيًا — افتحها واختر ما تحتاجه.</p>
