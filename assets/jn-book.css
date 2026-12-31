@@ -47,3 +47,9 @@ html[data-sys] body a{color:#6b4f22!important}
 .jsec .card{height:auto!important}
 /* الورق على شرائح القراءة والبطاقات داخل الصفحات الداخلية */
 html[data-sys] body .jsec .card,html[data-sys] body .card.jn-reveal{background:#fbf7ec!important;border:1px solid #d9cbaa!important;box-shadow:0 1px 0 rgba(120,96,60,.08),0 10px 20px -18px rgba(60,45,25,.5)!important}
+
+/* شريط العنوان الداخلي (pband) كمان ورق بدل الكحلي */
+.pband{background:linear-gradient(180deg,#f3ecdb,#efe6d1)!important;border-bottom:1px solid #d9cbaa!important;box-shadow:none!important}
+.pband .pback,.pband .pcrumb,.pband .pcrumb a,.pband .pcrumb b,.pband .ptitle,.pband .psub{color:#2b2116!important}
+.pband .pback{border:1px solid #d9cbaa!important;background:#fbf7ec!important;border-radius:12px!important;padding:6px 12px!important}
+.pband .pcrumb a{color:#6b4f22!important;text-decoration:none!important}
