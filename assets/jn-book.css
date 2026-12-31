@@ -1,0 +1,49 @@
+/* جَنَّة — ورق كتاب كلاسيكي (تجربة على /tafsir/ فقط)
+   الخط: Amiri (OFL) مستضاف محليًا. الورق: عاجي دافئ بملمس خفيف. النص: بنّي داكن. */
+@font-face{font-family:'Amiri';src:url('/assets/fonts/amiri-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Amiri';src:url('/assets/fonts/amiri-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --book-paper:#f7f1e3;
+  --book-paper-2:#fbf7ec;
+  --book-ink:#241d14;
+  --book-ink-soft:#4a3f31;
+  --book-rule:#d9cbaa;
+  --book-gold:#8a6f3c;
+}
+html[data-read][data-sys] body,html[data-sys] body,html body,body{
+  background-color:var(--book-paper)!important;
+  background-image:
+    radial-gradient(rgba(120,96,60,.055) 1px, transparent 1px),
+    radial-gradient(rgba(120,96,60,.04) 1px, transparent 1px)!important;
+  background-size:5px 5px,9px 9px!important;
+  background-position:0 0,3px 3px!important;
+  color:var(--book-ink)!important;
+  font-family:'Amiri','Noto Naskh Arabic',serif!important;
+  font-size:19px!important;
+  line-height:1.95!important;
+}
+html body h1,html body h2,html body h3,html[data-sys] body h1,html[data-sys] body h2,html[data-read][data-sys] body h1,html[data-read][data-sys] body h2,h1,h2,h3{
+  font-family:'Amiri','Noto Naskh Arabic',serif!important;
+  color:#2b2116!important;
+  letter-spacing:0!important;
+}
+html body p,html[data-sys] body p{color:var(--book-ink)!important}
+html[data-sys] body .card,html[data-sys] body .panel,html[data-sys] body .glass{
+  background:var(--book-paper-2)!important;
+  border-color:var(--book-rule)!important;
+  box-shadow:0 1px 0 rgba(120,96,60,.10),0 12px 24px -22px rgba(60,45,25,.55)!important;
+}
+html[data-sys] body a{color:#6b4f22!important}
+
+/* الشريط العلوي ورأس الصفحة كمان ورق، عشان الصفحة كلها تبقى كتاب واحد */
+.hdr,.hd{background:#f3ecdb!important;background-image:none!important;border-bottom:1px solid #d9cbaa!important;box-shadow:none!important}
+.hdr .wm b,.hdr .brand,.hdr .nav a{color:#2b2116!important}
+.hdr .ibtn,.hdr .ic-btn{color:#4a3f31!important;border-color:#d9cbaa!important;background:#fbf7ec!important}
+.jfp-row,.jfp-btns,.jfp-b{background:var(--book-paper-2)!important;border-color:var(--book-rule)!important;color:var(--book-ink)!important}
+.jfp-btns .jfp-b{color:var(--book-ink)!important}
+
+/* أوصاف الكتب في «المكتبة» و«التراث» كانت مخفية بـCSS — رجعت ظاهرة */
+.jsec .card p{display:block!important}
+.jsec .card{height:auto!important}
+/* الورق على شرائح القراءة والبطاقات داخل الصفحات الداخلية */
+html[data-sys] body .jsec .card,html[data-sys] body .card.jn-reveal{background:#fbf7ec!important;border:1px solid #d9cbaa!important;box-shadow:0 1px 0 rgba(120,96,60,.08),0 10px 20px -18px rgba(60,45,25,.5)!important}

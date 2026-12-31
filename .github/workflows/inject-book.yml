@@ -1,0 +1,49 @@
+name: inject-book
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: inject-book
+  cancel-in-progress: false
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - name: inject stylesheet link into every inner page
+        run: |
+          python3 - <<'PY'
+          import os, re
+          LINK = '<link rel="stylesheet" href="/jannat-v3/assets/jn-book.css">'
+          n = 0; changed = 0
+          for dp, dn, fn in os.walk('.'):
+              if '.git' in dp.split(os.sep) or '.github' in dp.split(os.sep): continue
+              for f in fn:
+                  if not f.endswith('.html'): continue
+                  p = os.path.join(dp, f); n += 1
+                  rel = os.path.relpath(p, '.')
+                  if rel == 'index.html': continue          # الرئيسية تفضل كحلي/ذهبي
+                  s = open(p, encoding='utf-8', errors='ignore').read()
+                  if 'jn-book.css' in s: continue
+                  if '</head>' not in s: continue
+                  s = s.replace('</head>', LINK + '</head>', 1)
+                  open(p, 'w', encoding='utf-8').write(s)
+                  changed += 1
+          print('html files', n, 'linked', changed)
+          PY
+      - name: commit
+        run: |
+          git config user.name "book-bot"
+          git config user.email "book-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "ورق وخط: Amiri + ورق عاجي على كل الصفحات الداخلية + إظهار أوصاف الكتب" || echo nothing
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: .}
+      - uses: actions/deploy-pages@v4
