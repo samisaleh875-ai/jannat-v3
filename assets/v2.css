@@ -186,3 +186,20 @@ body::before,body::after{display:none!important}
  .hero-search{position:absolute!important;bottom:16px!important;left:16px!important;right:16px!important;top:auto!important;max-width:900px;margin:0 auto}
  .hero-copy{padding-bottom:104px!important}
 }
+
+/* ===== v4.2 — المرحلة ٢: صف تنقّل حبّات + الإحصاءات ٢×٢ ===== */
+@media(max-width:860px){
+ .hdr .nav{display:flex!important;order:3;width:100%;gap:6px;overflow-x:auto;padding:8px 2px 2px;flex-wrap:nowrap;margin:0}
+ .hdr .nav a{padding:8px 14px;border-radius:999px;border:1px solid rgba(233,196,111,.26);white-space:nowrap;font-size:.88rem;color:#e8eefc!important;background:rgba(255,255,255,.04);text-decoration:none}
+ .hdr .nav a[aria-current="page"]{background:linear-gradient(160deg,#f7dc90,#c9a24a)!important;color:#0d1730!important;border-color:transparent!important;font-weight:800}
+ .hdr .hd-in{flex-wrap:wrap!important}
+}
+@media(max-width:760px){
+ .hero-stats{display:block!important;margin:14px 12px 0!important;padding:0!important}
+ .hero-stats .sbar{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+ .hero-stats .sdiv{display:none!important}
+ .hero-stats .stat{background:linear-gradient(150deg,rgba(16,28,52,.94),rgba(8,14,28,.96))!important;border:1px solid rgba(233,196,111,.22)!important;border-radius:16px!important;padding:14px 12px!important;display:flex!important;flex-direction:column;align-items:center;gap:4px;box-shadow:0 14px 28px -20px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.06)!important;width:100%!important}
+ .hero-stats .stat b{font-size:1.62rem!important;color:#ffeec0!important;font-weight:800;line-height:1.1}
+ .hero-stats .stat span{font-size:.8rem!important;color:#b7c9e4!important}
+ .hero-stats .stat .ico{width:18px;height:18px;opacity:.85}
+}
