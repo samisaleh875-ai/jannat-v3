@@ -215,3 +215,15 @@ body::before,body::after{display:none!important}
  .hero-stage{aspect-ratio:780/640!important}
  .hero-copy{padding-bottom:16px!important}
 }
+
+/* ===== v4.4 — شريط بحث مستقل تحت الهيرو على الموبايل ===== */
+@media(max-width:559px){
+ .hero-search form{display:flex;align-items:center;gap:6px;background:#fff!important;border-radius:999px!important;
+   padding:6px 6px 6px 16px!important;box-shadow:0 14px 28px -18px rgba(0,0,0,.85)!important;border:1px solid rgba(233,196,111,.45)!important}
+ .hero-search input{flex:1 1 auto;min-width:0;border:0!important;outline:0!important;background:transparent!important;
+   color:#16233c!important;font-size:.95rem!important;padding:10px 4px!important}
+ .hero-search input::placeholder{color:#6b7a92!important}
+ .hero-search .go{flex:0 0 auto;width:42px;height:42px;border-radius:999px!important;display:inline-flex;align-items:center;justify-content:center;
+   background:linear-gradient(160deg,#f7dc90,#c9a24a)!important;color:#0d1730!important;border:0!important}
+ .hero-search .go .ico{width:18px;height:18px;stroke:#0d1730}
+}
