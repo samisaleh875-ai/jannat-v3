@@ -375,3 +375,40 @@ body::before,body::after{display:none!important}
  .hero-card{top:0!important;bottom:0!important;left:0!important;border-radius:0 22px 22px 0!important}
  .hero-copy{top:0!important;bottom:0!important}
 }
+
+/* ===== v4.6 — صور الهيرو مقصوصة (اتشال الـ٢٢٪ الكحلي من الملف) + ديسكتوب ٤٤٠ + مساحة لشريط الوقت ===== */
+@media(max-width:899px){
+ .hero-art{height:100%!important;top:0!important;bottom:auto!important}
+}
+@media(max-width:760px){
+ body{padding-bottom:48px!important}
+}
+@media(min-width:900px){
+ .hero-stage{height:440px!important;min-height:440px!important}
+ .hero-card{top:10px!important;bottom:10px!important;left:10px!important;border-radius:18px!important}
+ .hero-copy{top:0!important;bottom:0!important}
+ .hero-copy .hero-emblem{display:block!important;height:46px!important;max-height:46px!important;width:auto!important;margin:0 auto 10px!important;opacity:.95}
+ .hero-copy .title{font-size:clamp(40px,4.4vw,58px)!important;line-height:1.12!important}
+ .hero-copy .sub{font-size:1.02rem!important;margin-top:6px!important}
+ .hero-copy .orn{margin:10px auto!important}
+ .hero-copy .tag{font-size:.92rem!important;margin-top:2px!important}
+ .hero-cta{margin-top:26px!important}
+ .hero-cta .hbtn{min-height:54px!important;padding:0 28px!important;font-size:1.06rem!important}
+}
+
+/* v4.6b — تكبير بلوك نص الديسكتوب عشان المساحة الفاضية فوقه وتحته تبقى ≤ ٦٠px */
+@media(min-width:900px){
+ .hero-copy .hero-emblem{height:64px!important;max-height:64px!important;margin:0 auto 14px!important}
+ .hero-copy .title{font-size:clamp(44px,4.8vw,62px)!important}
+ .hero-copy .sub{font-size:1.08rem!important;margin-top:10px!important}
+ .hero-copy .orn{margin:14px auto!important}
+ .hero-copy .tag{font-size:.98rem!important;margin-top:6px!important}
+ .hero-cta{margin-top:32px!important}
+ .hero-cta .hbtn{min-height:58px!important;padding:0 32px!important;font-size:1.1rem!important}
+}
+
+/* v4.6c — على ٣٩٠: صورة واحدة بعرض الكارت بدل شريحتين (التكوين يبان أكتر) */
+@media(max-width:559px){
+ .hero-art-l{width:100%!important;max-width:100%!important;object-position:center 42%!important}
+ .hero-art-r{display:none!important}
+}
