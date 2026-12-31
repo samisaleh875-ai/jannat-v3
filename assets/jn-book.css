@@ -53,3 +53,14 @@ html[data-sys] body .jsec .card,html[data-sys] body .card.jn-reveal{background:#
 .pband .pback,.pband .pcrumb,.pband .pcrumb a,.pband .pcrumb b,.pband .ptitle,.pband .psub{color:#2b2116!important}
 .pband .pback{border:1px solid #d9cbaa!important;background:#fbf7ec!important;border-radius:12px!important;padding:6px 12px!important}
 .pband .pcrumb a{color:#6b4f22!important;text-decoration:none!important}
+
+/* ===== تثبيت الورق على كل شريط داخل الصفحات (specificity أعلى من أنماط الصفحة) ===== */
+html body .hdr,html body .hdr .hdr-in,html[data-sys] body .hdr{background:#f3ecdb!important;background-image:none!important;border-bottom:1px solid #d9cbaa!important;box-shadow:none!important}
+html body .hdr .wm b,html body .hdr .brand,html body .hdr .nav a,html body .hdr .lang-t{color:#2b2116!important}
+html body .hdr .ibtn,html body .hdr button,html body .hdr .ic-btn{background:#fbf7ec!important;border:1px solid #d9cbaa!important;color:#4a3f31!important}
+html body .hdr .ibtn svg,html body .hdr button svg{stroke:#4a3f31!important;color:#4a3f31!important;fill:none!important}
+html body .hdr .ibtn .ni,html body .hdr button .ni{fill:#4a3f31!important;stroke:none!important}
+html body .pband,html[data-sys] body .pband{background:linear-gradient(180deg,#f3ecdb,#efe6d1)!important;border-bottom:1px solid #d9cbaa!important;box-shadow:none!important}
+html body .pband .pback,html body .pband .pcrumb,html body .pband .pcrumb a,html body .pband .pcrumb b,html body .pband .ptitle,html body .pband .psub{color:#2b2116!important}
+html body .pcard,html body .sura-meta,html[data-sys] body .pcard{background:#fbf7ec!important;border:1px solid #d9cbaa!important;color:#241d14!important;box-shadow:0 1px 0 rgba(120,96,60,.10)!important}
+html body .sura-meta *,html body .pcard *{color:#241d14!important}
