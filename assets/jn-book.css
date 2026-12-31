@@ -82,3 +82,9 @@ html[data-sys] body h1,html[data-sys] body h2,html[data-sys] body h3,html[data-s
 html body .psub.psub,html body .gsub.gsub,html body small,html body .pcrumb.pcrumb,html body .pcrumb.pcrumb span{color:#4a3f31!important}
 /* الذهبي يفضل في الأزرار واللينكات المميزة بس */
 html body .btn,html body .more-btn,html body a.pback{color:#2b2116!important}
+
+/* ===== حبر غامق لكل نص داخل المحتوى على الصفحات الورقية (يشمل prayer-times وshuyukh) ===== */
+html body main main,html body main main *,html[data-sys] body main main,html[data-sys] body main main *{color:#241d14!important}
+html body main main .muted,html body main main small,html body main main .k,html body main main .sub,html body main main .cd{color:#4a3f31!important}
+html body main main .btn,html body main main button,html body main main .jnd-t,html body main main .clock,html body main main .h{color:#241d14!important}
+html body main main svg,html body main main svg *{stroke:currentColor}
