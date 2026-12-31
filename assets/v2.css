@@ -300,15 +300,15 @@ body::before,body::after{display:none!important}
  .hero-stage{aspect-ratio:auto!important;height:356px!important;min-height:356px!important}
  .hero-stats{margin:8px 12px 0!important}
  .hero-search{margin:8px 14px 0!important}
- #sections .start-here{padding-top:10px!important}
- #sections .sh-head{margin:0 0 8px!important}
- #sections .sh-head h2{font-size:1.12rem!important;margin:0 0 2px!important}
- #sections .sh-sub{font-size:.78rem!important;line-height:1.35!important;margin:0!important}
- #sections .sh-grid{gap:8px!important}
- #sections .sh-item{padding:8px 6px!important;min-height:0!important}
- #sections .sh-item small{display:none!important}
- #sections .sh-item svg{width:20px!important;height:20px!important}
- #sections .sh-most{display:none!important}
+ .sh-strip .start-here{padding-top:10px!important}
+ .sh-strip .sh-head{margin:0 0 8px!important}
+ .sh-strip .sh-head h2{font-size:1.12rem!important;margin:0 0 2px!important}
+ .sh-strip .sh-sub{font-size:.78rem!important;line-height:1.35!important;margin:0!important}
+ .sh-strip .sh-grid{gap:8px!important}
+ .sh-strip .sh-item{padding:8px 6px!important;min-height:0!important}
+ .sh-strip .sh-item small{display:none!important}
+ .sh-strip .sh-item svg{width:20px!important;height:20px!important}
+ .sh-strip .sh-most{display:none!important}
 }
 
 /* v4.5d — كروت إحصاءات ٨٨px ورأس أقسام أضيق عشان أول صف يبان على ٣٩٠ */
@@ -317,11 +317,11 @@ body::before,body::after{display:none!important}
  .hero-stats .stat b{font-size:1.875rem!important}
 }
 @media(max-width:559px){
- #sections .start-here{padding-top:8px!important}
- #sections .sh-head{margin:0 0 6px!important;display:block!important}
- #sections .sh-head h2{font-size:1.05rem!important;margin:0!important;line-height:1.3!important}
- #sections .sh-sub{font-size:.72rem!important;line-height:1.3!important;margin:2px 0 0!important}
- #sections .sh-item{padding:7px 4px!important}
+ .sh-strip .start-here{padding-top:8px!important}
+ .sh-strip .sh-head{margin:0 0 6px!important;display:block!important}
+ .sh-strip .sh-head h2{font-size:1.05rem!important;margin:0!important;line-height:1.3!important}
+ .sh-strip .sh-sub{font-size:.72rem!important;line-height:1.3!important;margin:2px 0 0!important}
+ .sh-strip .sh-item{padding:7px 4px!important}
 }
 
 /* v4.5e — الهيدر يتمدّد لصف الحبّات، وكروت ٨٤px، وإخفاء سطر الوصف تحت «ابدأ من هنا» */
@@ -333,11 +333,11 @@ body::before,body::after{display:none!important}
  .hero-stats .stat{height:84px!important;padding:7px 14px!important}
 }
 @media(max-width:559px){
- #sections .sh-sub{display:none!important}
- #sections .start-here{padding-top:6px!important}
+ .sh-strip .sh-sub{display:none!important}
+ .sh-strip .start-here{padding-top:6px!important}
  .hero-stats{margin:6px 12px 0!important}
  .hero-search{margin:6px 14px 0!important}
- #sections .sh-grid{gap:7px!important}
+ .sh-strip .sh-grid{gap:7px!important}
 }
 
 /* v4.5f — ارتفاع الهيرو على ٣٩٠ عند ٣٢٦ عشان أول صف أقسام يعدّي شريط الوقت العائم (٨٠٠–٨٣١) */
@@ -363,7 +363,7 @@ body::before,body::after{display:none!important}
 @media(max-width:559px){
  .hero-stage{height:316px!important;min-height:316px!important}
  .hdr .hdr-in nav.nav{padding:4px 2px 0!important}
- #sections .start-here{padding-top:4px!important}
+ .sh-strip .start-here{padding-top:4px!important}
  .hero-search{margin:5px 14px 0!important}
 }
 
@@ -419,5 +419,15 @@ body::before,body::after{display:none!important}
 .sh-item{background:linear-gradient(150deg,rgba(23,43,76,.92),rgba(9,16,32,.95))!important;border:1px solid rgba(233,196,111,.28)!important}
 .sh-item:hover{border-color:rgba(233,196,111,.6)!important}
 @media(max-width:559px){
- #sections .sh-item svg{width:26px!important;height:26px!important}
+ .sh-strip .sh-item svg{width:26px!important;height:26px!important}
 }
+
+/* v4.7 — «ابدأ من هنا» أول الصفحة على كل المقاسات + ترتيب الموبايل بعد نقله بره #sections */
+@media(max-width:760px){
+ .sh-strip{order:4}
+ #sections{order:5}
+ .jn-strip-wrap{order:6}
+ #jnTasbih{order:7}
+ .jn-foot{order:8}
+}
+.sh-strip{margin-top:2px}
