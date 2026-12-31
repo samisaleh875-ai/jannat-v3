@@ -203,3 +203,15 @@ body::before,body::after{display:none!important}
  .hero-stats .stat span{font-size:.8rem!important;color:#b7c9e4!important}
  .hero-stats .stat .ico{width:18px;height:18px;opacity:.85}
 }
+
+/* ===== v4.3 — تلاشي ناعم بلا حدود + هيرو ٣٩٠ أخف ===== */
+.hero-copy::before{width:min(900px,112%)!important;height:calc(100% + 48px)!important;border-radius:44px!important;
+ background:radial-gradient(58% 58% at 50% 50%, rgba(3,7,16,.82) 0%, rgba(3,7,16,.56) 44%, rgba(3,7,16,0) 76%)!important;
+ filter:blur(28px)!important;top:48%!important}
+@media(max-width:559px){
+ .hero-copy .tag{display:none!important}
+ .hero-search{position:static!important;left:auto!important;right:auto!important;bottom:auto!important;top:auto!important;
+   margin:12px 14px 0!important;width:auto!important;max-width:none!important}
+ .hero-stage{aspect-ratio:780/640!important}
+ .hero-copy{padding-bottom:16px!important}
+}
