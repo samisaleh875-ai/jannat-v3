@@ -1,4 +1,4 @@
-/* نظام الترجمة — يقرأ ملفات الموقع الرسمية /i18n/ui.<lang>.json */
+/* نظام الترجمة — يقرأ ملفات الموقع الرسمية /jannat-v3/i18n/ui.<lang>.json */
 window.I18N = (function () {
   "use strict";
   var LANGS = [
@@ -15,7 +15,7 @@ window.I18N = (function () {
   function meta(l) { return LANGS.filter(function (x) { return x[0] === l; })[0] || LANGS[0]; }
   function dirOf(l) { return meta(l)[2]; }
   function load(l) {
-    return fetch("/i18n/ui." + l + ".json", { cache: "no-cache" })
+    return fetch("/jannat-v3/i18n/ui." + l + ".json", { cache: "no-cache" })
       .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   }
   function apply() {

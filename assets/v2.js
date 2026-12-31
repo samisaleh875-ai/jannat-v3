@@ -201,7 +201,7 @@
   function ready(fn) { if (document.readyState !== "loading") { fn(); } else { document.addEventListener("DOMContentLoaded", fn); } }
   ready(function () {
     var page = document.documentElement.getAttribute("data-page") || "";
-    fetch(HOME + "assets/data/gates.json").then(function (r) { return r.json(); }).then(function (d) {
+    fetch(HOME + "/jannat-v3/assets/data/gates.json").then(function (r) { return r.json(); }).then(function (d) {
       GATES = (d && Array.isArray(d.gates)) ? d.gates : [];
       // chrome from live markup
       var s = q("#strip-date"); if (s) { dates(s); }

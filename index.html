@@ -274,6 +274,36 @@ try{
 <link rel="stylesheet" href="/jannat-v3/assets/css/v3-design.css">
 <style id="jn-noemblem">.hero-emblem{display:none!important}</style>
 <style id="jn-hidegtoggle">.gtoggle{display:none!important}</style>
+<style id="jn-live-style">
+/* ===== زجاج الهيدر ===== */
+.hdr{background:var(--hdr-gradient)!important;border-bottom:1px solid rgba(251,191,36,.28)!important;backdrop-filter:blur(14px) saturate(1.35);-webkit-backdrop-filter:blur(14px) saturate(1.35)}
+@supports not (backdrop-filter:blur(2px)){.hdr{background:rgba(255,255,255,.97)}}
+/* ===== دخول الهيرو ===== */
+@keyframes jnRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero .title,.hero .sub,.hero .tag,.hero-stats{animation:jnRise .65s cubic-bezier(.22,.61,.36,1) both}
+.hero .sub{animation-delay:.08s}.hero .tag{animation-delay:.16s}.hero-stats{animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){.hero .title,.hero .sub,.hero .tag,.hero-stats{animation:none}}
+/* ===== الأرقام ===== */
+.stat b number-flow{display:inline-block;font:inherit;color:inherit;line-height:inherit;font-variant-numeric:tabular-nums}
+/* ===== كروت بتتفاعل ===== */
+.card{will-change:transform}
+.card:active{transform:scale(.975)}
+/* ===== شريط الحالة الحي ===== */
+.jn-live{transition:transform .32s ease,opacity .32s ease;position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:9998;display:flex;align-items:center;gap:9px;
+ background:rgba(8,22,42,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8eef7;border:1px solid rgba(212,175,55,.35);
+ border-radius:999px;padding:7px 14px;font:500 12.5px/1.5 "JSalawat","JD",system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35);
+ max-width:calc(100vw - 24px);overflow:hidden;white-space:nowrap}
+.jn-live b{color:#f0d27a;font-weight:700;font-variant-numeric:tabular-nums}
+.jn-live .dot{width:7px;height:7px;border-radius:50%;background:#37d67a;box-shadow:0 0 0 0 rgba(55,214,122,.7);animation:jnPulse 2.4s infinite}
+@keyframes jnPulse{0%{box-shadow:0 0 0 0 rgba(55,214,122,.6)}70%{box-shadow:0 0 0 8px rgba(55,214,122,0)}100%{box-shadow:0 0 0 0 rgba(55,214,122,0)}}
+.jn-live .sep{width:1px;height:12px;background:rgba(255,255,255,.18)}
+.jn-live number-flow{display:inline-block;font:inherit;color:inherit;line-height:1;font-variant-numeric:tabular-nums}
+.jn-live .k{opacity:.72;font-size:11.5px}.jn-live .g{display:inline-flex;align-items:center;gap:7px}
+@media (max-width:430px){.jn-live{font-size:11px;gap:7px;padding:6px 11px}.jn-live .k{font-size:10px}.jn-live .g[data-g="pages"],.jn-live .g[data-g="hadith"]{display:none}}
+@media (prefers-reduced-motion:reduce){.jn-live .dot{animation:none}}
+.jn-live.is-hidden{transform:translate(-50%,150%);opacity:0;pointer-events:none}
+</style>
+
 </head>
 <body data-page="home">
 <header class="hdr" id="hdr">
@@ -408,13 +438,13 @@ try{
  <div class="wrap">
   <div class="hero-stats">
    <div class="sbar">
-    <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-mushaf"/></svg><b>114</b><span>سورة</span></div>
+    <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-mushaf"/></svg><b data-nf="114">114</b><span>سورة</span></div>
     <i class="sdiv" aria-hidden="true"></i>
-    <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-verse"/></svg><b>6,236</b><span>آية كريمة</span></div>
+    <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-verse"/></svg><b data-nf="6,236">6,236</b><span>آية كريمة</span></div>
     <i class="sdiv" aria-hidden="true"></i>
     <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-book"/></svg><b>١٥٨٤٦</b><span>حديثًا</span></div>
     <i class="sdiv" aria-hidden="true"></i>
-    <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-grid"/></svg><b>61</b><span>قسمًا رئيسيًا</span></div>
+    <div class="stat"><svg class="ico" aria-hidden="true" width="20" height="20"><use href="#i-grid"/></svg><b data-nf="61">61</b><span>قسمًا رئيسيًا</span></div>
    </div>
   </div>
  </div>
@@ -1086,5 +1116,19 @@ ic();new MutationObserver(ic).observe(document.documentElement,{attributes:true,
 <script src="/jannat-v3/assets/js/jn-ui.21544b5b.js" defer></script>
 <script src="/jannat-v3/js/jn-apk.js?v=20261230a" defer></script>
 <script src="fresh-check.js" defer></script><script src="/jannat-v3/assets/js/v3-motion.js" defer></script>
+<style id="jn-hdr-fix">html body .hdr{background:linear-gradient(180deg,#122042 0%,#0d1730 100%)!important;border-bottom:1px solid rgba(251,191,36,.28)!important}html body .hdr .hdr-in{background:transparent!important;border-color:transparent!important}</style>
+
+<div class="jn-live" id="jnLive" role="status" aria-live="polite">
+ <span class="dot" aria-hidden="true"></span>
+ <span class="g"><span class="k">آخر تحديث</span><b id="jnLiveTime">…</b></span>
+ <span class="g" data-g="sections"><span class="sep"></span><span class="k">الأقسام</span><b data-live="sections">61</b></span>
+ <span class="g" data-g="pages"><span class="sep"></span><span class="k">الصفحات</span><b data-live="pages">74</b></span>
+ <span class="g" data-g="hadith"><span class="sep"></span><span class="k">الأحاديث</span><b data-live="hadith">15,846</b></span>
+</div>
+<link rel="stylesheet" href="vendor/aos-trim.css">
+<script src="vendor/aos.js" defer></script>
+<script src="vendor/jn-motion.js" defer></script>
+<script type="module" src="vendor/jn-live.js"></script>
+
 </body>
 </html>
