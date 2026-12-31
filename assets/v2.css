@@ -227,3 +227,151 @@ body::before,body::after{display:none!important}
    background:linear-gradient(160deg,#f7dc90,#c9a24a)!important;color:#0d1730!important;border:0!important}
  .hero-search .go .ico{width:18px;height:18px;stroke:#0d1730}
 }
+
+/* ===== v4.5 — إزالة المساحة الميتة + إحصاءات مضغوطة + حبّات الهيدر + هيرو عمودين ===== */
+.hero-stage{overflow:hidden}
+.hero-stage::after{background:linear-gradient(to bottom,rgba(7,27,49,.30) 0%,rgba(7,27,49,.16) 45%,rgba(7,27,49,.02) 80%,rgba(7,27,49,0) 100%)!important}
+.hero-card{display:contents}
+/* الصور: نمدّها لتحت عشان الشريط الكحلي الميت (٢٢٪ من أسفل الصورة) يطلع بره الإطار */
+@media(max-width:899px){
+ .hero-art{height:calc(100% + 100px)!important;top:auto!important;bottom:-100px!important}
+}
+@media(max-width:559px){
+ .hero-art{height:calc(100% + 80px)!important;bottom:-80px!important}
+ .hero-art-l{object-position:22% 50%!important}
+ .hero-art-r{object-position:78% 50%!important}
+ .hero-copy{padding-bottom:14px!important}
+ .hero-search{margin:10px 14px 0!important}
+}
+/* الإحصاءات: كارت ٩٦px، رقم ٣٠px، عنوان ١٢px، أيقونة جنب العنوان */
+@media(max-width:760px){
+ .hero-stats{margin:10px 12px 0!important}
+ .hero-stats .sbar{gap:8px!important}
+ .hero-stats .stat{height:96px!important;padding:10px 14px!important;display:grid!important;flex-direction:row!important;
+   grid-template-columns:auto 1fr;grid-template-rows:auto auto;align-content:center;justify-items:start;
+   column-gap:7px;row-gap:4px;box-sizing:border-box!important}
+ .hero-stats .stat b{grid-column:1/-1;grid-row:1;font-size:1.875rem!important;line-height:1!important}
+ .hero-stats .stat .ico{grid-column:1;grid-row:2;width:14px!important;height:14px!important;align-self:center;margin:0}
+ .hero-stats .stat span{grid-column:2;grid-row:2;font-size:.75rem!important;line-height:1!important}
+}
+/* صف الحبّات في الهيدر: تغليب القاعدة اللي بتخفيه (‎.hdr nav.nav‎ عند ٦٩٩px) */
+@media(max-width:860px){
+ .hdr .hdr-in{flex-wrap:wrap!important;row-gap:0}
+ .hdr .hdr-in nav.nav{display:flex!important;order:3;width:100%;gap:6px;overflow-x:auto;padding:6px 2px 2px;flex-wrap:nowrap;margin:0;scrollbar-width:none}
+ .hdr .hdr-in nav.nav::-webkit-scrollbar{display:none}
+ .hdr .hdr-in nav.nav a{padding:7px 14px;border-radius:999px;border:1px solid rgba(233,196,111,.26);white-space:nowrap;font-size:.85rem;color:#e8eefc!important;background:rgba(255,255,255,.04);text-decoration:none;line-height:1.4}
+ .hdr .hdr-in nav.nav a[aria-current="page"]{background:linear-gradient(160deg,#f7dc90,#c9a24a)!important;color:#0d1730!important;border-color:transparent!important;font-weight:800}
+}
+/* الديسكتوب: عمودين — نص يمين + كارت صورة شمال */
+@media(min-width:900px){
+ .hero-stage{height:540px!important;min-height:540px!important;background:#050a18!important;background-image:none!important;display:block!important}
+ .hero-photo{display:none!important}
+ .hero-card{display:block!important;position:absolute!important;top:24px!important;bottom:24px!important;left:24px!important;right:auto!important;
+   width:42%!important;border-radius:20px!important;overflow:hidden!important;z-index:1;
+   border:1px solid rgba(233,196,111,.28)!important;box-shadow:0 28px 56px -30px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.06)!important}
+ .hero-card .hero-art{position:absolute!important;top:0!important;left:0!important;bottom:auto!important;width:100%!important;height:126%!important;
+   max-width:none!important;max-width:100%!important;object-fit:cover!important;object-position:center 30%!important;
+   -webkit-mask-image:none!important;mask-image:none!important;z-index:1}
+ .hero-card .hero-art-r{display:none!important}
+ .hero-copy{position:absolute!important;top:24px!important;bottom:24px!important;right:24px!important;left:calc(42% + 56px)!important;
+   width:auto!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center!important;padding:0!important;z-index:2}
+ .hero-copy::before{display:none!important}
+ .hero-copy .title{font-size:clamp(34px,3.6vw,52px)!important}
+ .hero-cta{margin-top:22px!important}
+}
+/* كروت الأقسام: حشو داخلي وظل خارجي زي المرجع */
+.card.sqcard{border-radius:18px!important;box-shadow:0 20px 38px -26px rgba(0,0,0,.9)!important;overflow:hidden!important}
+.card.sqcard .cbody{padding:14px 16px 18px!important}
+
+/* v4.5b — الموبايل: الأقسام تطلع قبل الكونسول والمسبحة (أول صف أقسام يبان من غير سكرول) */
+@media(max-width:760px){
+ body{display:flex!important;flex-direction:column!important}
+ #hdr{order:1}
+ .hero{order:2}
+ .hero-search{order:3}
+ #sections{order:4}
+ .jn-strip-wrap{order:5}
+ #jnTasbih{order:6}
+ .jn-foot{order:7}
+}
+
+/* v4.5c — ضبط الارتفاعات: هيرو ~٣٥٦ على ٣٩٠ + رأس «ابدأ من هنا» مضغوط */
+@media(max-width:559px){
+ .hero-stage{aspect-ratio:auto!important;height:356px!important;min-height:356px!important}
+ .hero-stats{margin:8px 12px 0!important}
+ .hero-search{margin:8px 14px 0!important}
+ #sections .start-here{padding-top:10px!important}
+ #sections .sh-head{margin:0 0 8px!important}
+ #sections .sh-head h2{font-size:1.12rem!important;margin:0 0 2px!important}
+ #sections .sh-sub{font-size:.78rem!important;line-height:1.35!important;margin:0!important}
+ #sections .sh-grid{gap:8px!important}
+ #sections .sh-item{padding:8px 6px!important;min-height:0!important}
+ #sections .sh-item small{display:none!important}
+ #sections .sh-item svg{width:20px!important;height:20px!important}
+ #sections .sh-most{display:none!important}
+}
+
+/* v4.5d — كروت إحصاءات ٨٨px ورأس أقسام أضيق عشان أول صف يبان على ٣٩٠ */
+@media(max-width:760px){
+ .hero-stats .stat{height:88px!important;padding:8px 14px!important;row-gap:2px!important}
+ .hero-stats .stat b{font-size:1.875rem!important}
+}
+@media(max-width:559px){
+ #sections .start-here{padding-top:8px!important}
+ #sections .sh-head{margin:0 0 6px!important;display:block!important}
+ #sections .sh-head h2{font-size:1.05rem!important;margin:0!important;line-height:1.3!important}
+ #sections .sh-sub{font-size:.72rem!important;line-height:1.3!important;margin:2px 0 0!important}
+ #sections .sh-item{padding:7px 4px!important}
+}
+
+/* v4.5e — الهيدر يتمدّد لصف الحبّات، وكروت ٨٤px، وإخفاء سطر الوصف تحت «ابدأ من هنا» */
+@media(max-width:860px){
+ .hdr{height:auto!important;min-height:0!important;max-height:none!important}
+ .hdr .hdr-in{height:auto!important;min-height:0!important}
+}
+@media(max-width:760px){
+ .hero-stats .stat{height:84px!important;padding:7px 14px!important}
+}
+@media(max-width:559px){
+ #sections .sh-sub{display:none!important}
+ #sections .start-here{padding-top:6px!important}
+ .hero-stats{margin:6px 12px 0!important}
+ .hero-search{margin:6px 14px 0!important}
+ #sections .sh-grid{gap:7px!important}
+}
+
+/* v4.5f — ارتفاع الهيرو على ٣٩٠ عند ٣٢٦ عشان أول صف أقسام يعدّي شريط الوقت العائم (٨٠٠–٨٣١) */
+@media(max-width:559px){
+ .hero-stage{height:326px!important;min-height:326px!important}
+ .hdr .hdr-in nav.nav{padding:5px 2px 1px!important}
+}
+
+/* v4.5g — إظهار كل حبّات التنقّل (قاعدة ‎.hdr .nav a:not([aria-current]){display:none}‎ كانت بتخفي الباقي) */
+@media(max-width:860px){
+ .hdr .hdr-in nav.nav{overflow-x:auto!important;overflow-y:hidden!important}
+ .hdr .hdr-in nav.nav a{display:inline-flex!important;align-items:center!important;flex:0 0 auto!important}
+}
+
+/* v4.5h — حبّات الهيدر: حشو وظلّ واضح */
+@media(max-width:860px){
+ .hdr .hdr-in nav.nav{gap:8px!important}
+ .hdr .hdr-in nav.nav a{padding:6px 15px!important;border-radius:999px!important;min-height:30px!important;box-shadow:0 2px 8px -4px rgba(0,0,0,.7)!important}
+ .hdr .hdr-in nav.nav a[aria-current="page"]{box-shadow:0 6px 14px -8px rgba(233,196,111,.85)!important}
+}
+
+/* v4.5i — ٣١٦px على ٣٩٠: الصف بيمرّ كامل فوق شريط الوقت العائم (٨٠٠) */
+@media(max-width:559px){
+ .hero-stage{height:316px!important;min-height:316px!important}
+ .hdr .hdr-in nav.nav{padding:4px 2px 0!important}
+ #sections .start-here{padding-top:4px!important}
+ .hero-search{margin:5px 14px 0!important}
+}
+
+/* v4.5j — الطبقة ما تعدّيش فوق الهيرو، وكارت الصورة على الديسكتوب لازق في حدود الإطار (مفيش صف مصمت) */
+@media(max-width:559px){
+ .hero-copy::before{height:calc(100% - 18px)!important;top:53%!important}
+}
+@media(min-width:900px){
+ .hero-card{top:0!important;bottom:0!important;left:0!important;border-radius:0 22px 22px 0!important}
+ .hero-copy{top:0!important;bottom:0!important}
+}
