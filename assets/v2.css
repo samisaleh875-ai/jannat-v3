@@ -431,3 +431,14 @@ body::before,body::after{display:none!important}
  .jn-foot{order:8}
 }
 .sh-strip{margin-top:2px}
+
+/* v4.7b — شريط البحث في التدفّق على كل المقاسات (كان absolute فبيتراكب مع «ابدأ من هنا») */
+@media(min-width:560px){
+ .hero-search{position:static!important;left:auto!important;right:auto!important;bottom:auto!important;top:auto!important;
+   max-width:900px!important;margin:12px auto 0!important;width:auto!important;padding:0 14px!important;box-sizing:border-box}
+ .hero-search form{background:#fff!important;border-radius:999px!important;padding:6px 6px 6px 16px!important;
+   box-shadow:0 14px 28px -18px rgba(0,0,0,.85)!important;border:1px solid rgba(233,196,111,.45)!important;display:flex;align-items:center;gap:6px}
+ .hero-search input{flex:1 1 auto;min-width:0;border:0!important;outline:0!important;background:transparent!important;color:#16233c!important;font-size:1rem!important;padding:10px 4px!important}
+ .hero-search input::placeholder{color:#6b7a92!important}
+ .hero-search .go{flex:0 0 auto;width:44px;height:44px;border-radius:999px!important;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#f7dc90,#c9a24a)!important;color:#0d1730!important;border:0!important}
+}
