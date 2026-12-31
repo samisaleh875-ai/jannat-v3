@@ -93,3 +93,7 @@ html body main main svg,html body main main svg *{stroke:currentColor}
 .jn-on-dark,.jn-on-dark *{color:#f5efe2!important}
 .jn-on-dark a{color:#f7e6b8!important}
 .jn-on-dark .muted,.jn-on-dark small,.jn-on-dark .k{color:#cfc3a8!important}
+
+/* البلوك الأسود الكبير: أيقونات svg.ic من غير مقاس بتاخد عرض الأب — نحدّدها */
+html body svg.ic,html body .ic{width:26px!important;height:26px!important;max-width:26px!important;max-height:26px!important;flex:0 0 26px!important;display:inline-block!important;vertical-align:middle!important}
+html body .card svg.ic,html body .jsec svg.ic{width:30px!important;height:30px!important;max-width:30px!important;max-height:30px!important}
