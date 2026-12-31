@@ -20,7 +20,7 @@
 <div class="rv-wrap">
   <div class="rv-h"><b>المراجعة</b><span id="rv-count">—</span></div>
   <div id="rv-list"></div>
-  <p class="rv-empty" id="rv-empty" hidden>مفيش آيات مستحقة للمراجعة دلوقتي. الأخطاء بترجع على فترات متباعدة: يوم، يومين، ٤، ٨، ١٦.</p>
+  <p class="rv-empty" id="rv-empty" hidden>لا توجد آيات مستحقة للمراجعة الآن. تعود الأخطاء على فترات متباعدة: يوم، يومان، ٤، ٨، ١٦.</p>
 </div>
 <script>
 (function(){
@@ -46,7 +46,7 @@
       ayah(it).then(function(txt){ if(txt)d.querySelector('.rv-ayah').textContent=txt; else d.querySelector('.rv-ayah').textContent='تعذّر جلب نص الآية من /qtext/.'; });
       var btns=document.createElement('div'); btns.className='rv-btns';
       var ok=document.createElement('button'); ok.type='button'; ok.className='rv-b'; ok.textContent='راجعتها صح';
-      var hard=document.createElement('button'); hard.type='button'; hard.className='rv-b ghost'; hard.textContent='لسه صعبة';
+      var hard=document.createElement('button'); hard.type='button'; hard.className='rv-b ghost'; hard.textContent='لا تزال صعبة';
       ok.onclick=function(){var a=load();a.forEach(function(x){if(x.s===it.s&&x.a===it.a){x.level=Math.min((x.level||0)+1,STEPS.length-1);x.ts=Date.now();}});save(a);render();};
       hard.onclick=function(){var a=load();a.forEach(function(x){if(x.s===it.s&&x.a===it.a){x.level=0;x.ts=Date.now();}});save(a);render();};
       btns.appendChild(ok); btns.appendChild(hard); d.appendChild(btns);

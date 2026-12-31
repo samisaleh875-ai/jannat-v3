@@ -502,3 +502,13 @@ body .page-body .slist>li>a:hover,body .page-body .sgrid>li>a:hover{color:#4A3D1
 html body small,html body p.tag,html body #jndSrc,html body p.sh-sub,html body p.gsub,
 html body p.copy,html body #tagline,html body #foot2.footcopy,html body .psrc,
 html body .footcopy{font-size:14px!important;line-height:1.7}
+
+/* لا شاشة تحميل: الموقع يفتح على المحتوى مباشرة */
+#splash,.splash,#jn-splash,.jn-splash,.boot-splash,.loading-screen,[data-splash]{display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;animation:none!important}
+
+/* إظهار المواقيت دائمًا: الزائر يشوف الأوقات أو يُطلب منه اختيار مدينته بوضوح */
+#jndTimes .jnd-t{display:block}
+#jndTimes.no-city{opacity:1}
+#jndTimes.no-city .jnd-t{display:block}
+#jndTimes.no-city::after{content:"المواقيت محسوبة لمدينة دسوق افتراضيًا — اختر مدينتك لتظهر مواقيتك";display:block;font-size:12px;color:var(--muted,#94a3b8);text-align:center;margin-top:6px}
+.ptimes-city.no-city #jndCity{display:inline}

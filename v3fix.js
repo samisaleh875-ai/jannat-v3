@@ -114,3 +114,18 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',watchDates); else watchDates();
   window.addEventListener('load',watchDates);
 })();
+
+/* إزالة أي شاشة تحميل قديمة فورًا */
+(function(){
+  function kill(){
+    var ids=['splash','jn-splash','boot-splash'];
+    for(var i=0;i<ids.length;i++){var e=document.getElementById(ids[i]); if(e&&e.parentNode)e.parentNode.removeChild(e);}
+    var cls=document.querySelectorAll('.splash,.jn-splash,.boot-splash,.loading-screen,[data-splash]');
+    for(var j=0;j<cls.length;j++){if(cls[j].parentNode)cls[j].parentNode.removeChild(cls[j]);}
+    try{ if(typeof hideSplash==='function') hideSplash(); }catch(e){}
+  }
+  kill();
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',kill);
+  window.addEventListener('load',kill);
+  setTimeout(kill,120); setTimeout(kill,600);
+})();

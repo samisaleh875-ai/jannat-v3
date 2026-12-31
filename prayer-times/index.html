@@ -23,8 +23,6 @@
 <meta name="twitter:title" content="مواقيت الصلاة — المواقيت والآذان بدقة">
 <meta name="twitter:description" content="مواقيت الصلاة والآذان حسب موقعك، بتقويم دقيق وبدون إعلانات.">
 <meta name="twitter:image" content="/assets/img/og-mawaqit.jpg">
-<link rel="icon" href="/jannat-v3/assets/img/icon-96.png" sizes="96x96">
-<link rel="apple-touch-icon" href="/jannat-v3/assets/img/icon-192.png">
 <link rel="preload" href="/jannat-v3/assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/jannat-v3/assets/fonts/amiri-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/jannat-v3/assets/img/hero-night.webp" as="image" type="image/webp" media="(prefers-color-scheme: dark)">
@@ -192,11 +190,12 @@ try{
 <p>تُحسب المواقيت بطريقة الهيئة المصرية العامة للمساحة افتراضيًا. وإذا كنت في بلد أخرى، فاختر طريقة الحساب والمذهب الذي يناسبك، وستُحسب المواقيت من جديد على الفور.</p>
 <h2 class="sh2">الصلاة القادمة</h2>
 <p>—</p>
-<p>جارٍ حساب المواقيت…</p>
-<p>الساعة الآن <b>—</b></p>
+<p id="ptNext">جارٍ حساب المواقيت…</p>
+<p id="ptNow">الساعة الآن <b>—</b></p>
 <h2 class="sh2">مواقيت اليوم</h2>
+<div id="ptTable" class="pt-table"><p>جارٍ حساب المواقيت…</p></div>
 <h2 class="sh2">اتجاه القبلة</h2>
-<p>—</p>
+<p id="ptQibla">—</p>
 <p>درجة من الشمال الحقيقي، في اتجاه عقارب الساعة. القبلة نحو الكعبة المشرفة في مكة المكرمة.</p>
 <h2 class="sh2">عن المواقيت</h2>
 <p>المواقيت الخمسة محدَّدة بعلامات فلكية لا بأرقام ثابتة: الفجر يبدأ بطلوع الفجر الصادق وينتهي بطلوع الشمس، والظهر يبدأ بزوال الشمس عن وسط السماء، والعصر يبدأ حين يصير ظل الشيء مثله، والمغرب يبدأ بغروب قرص الشمس، والعشاء يبدأ بمغيب الشفق الأحمر.</p>
@@ -409,5 +408,7 @@ if(b)b.addEventListener('click',function(){var d=document.documentElement;var n=
   if(!fill()){ var n=0,t=setInterval(function(){ if(fill()||++n>60) clearInterval(t); },250); }
 })();
 </script>
+<script src="/jannat-v3/prayer-times/pt-live.js" defer></script>
 </body>
 </html>
+<style>.pt-table table{width:100%;border-collapse:collapse;margin:6px 0 0}.pt-table th,.pt-table td{padding:9px 10px;border-bottom:1px solid #E2DCCB;text-align:right;font-size:16px}.pt-table th{color:#174638;font-weight:600}.pt-table td{color:#26332D}</style>
