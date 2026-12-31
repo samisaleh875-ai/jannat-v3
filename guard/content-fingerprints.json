@@ -1,0 +1,13 @@
+{
+ "generated_at": "2026-12-30T20:12:44+00:00",
+ "files": {
+  "quran-uthmani.txt": {
+   "sha256": "96452f3069e93d0bdfff508b69e497fcb28dc80d3d19ed5bbc7bafea9556dd11",
+   "bytes": 1388167,
+   "label": "نص المصحف المرجعي — ٦٢٣٦ آية، حرفًا بحرف"
+  }
+ },
+ "counts": {
+  "quran_lines": 6264
+ }
+}
