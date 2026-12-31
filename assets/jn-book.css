@@ -97,3 +97,15 @@ html body main main svg,html body main main svg *{stroke:currentColor}
 /* البلوك الأسود الكبير: أيقونات svg.ic من غير مقاس بتاخد عرض الأب — نحدّدها */
 html body svg.ic,html body .ic{width:26px!important;height:26px!important;max-width:26px!important;max-height:26px!important;flex:0 0 26px!important;display:inline-block!important;vertical-align:middle!important}
 html body .card svg.ic,html body .jsec svg.ic{width:30px!important;height:30px!important;max-width:30px!important;max-height:30px!important}
+
+/* كارت المواقيت: كل نص غامق على الورق + شارة المدينة مرتّبة */
+html body .jnd-t,html body .jnd-t .n,html body .jnd-t .h,html body .jnd-t .p,
+html body .clock,html body #clock,html body #hdate,html body #jndNext,html body #gdate,html body #jndSrc,
+html body .ptimes-city,html body .pct-w,html body .jnd-city-src,html body .psrc,html body .pct-all,
+html body .console .lbl,html body .console .cd,html body .console .cd.g,
+html body #pCitySel,html body .pct-wrap{color:#241d14!important}
+html body .console,html body .console.glass{background:#fbf7ec!important;border:1px solid #d9cbaa!important;box-shadow:0 1px 0 rgba(120,96,60,.10)!important}
+html body .jnd-t{background:#f3ecdb!important;border:1px solid #d9cbaa!important;border-radius:12px!important}
+html body .jnd-t[aria-current="true"],html body .jnd-t.on{background:#efe2c4!important;border-color:#b99a52!important}
+html body .pct-wrap{background:#f3ecdb!important;border:1px solid #d9cbaa!important;border-radius:10px!important;padding:2px 8px!important;display:inline-flex!important;align-items:center!important;gap:6px!important}
+html body #pCitySel{background:transparent!important;border:0!important;padding:0!important}
