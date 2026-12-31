@@ -156,12 +156,12 @@ html[data-theme="dark"] .pill.soon{background:#2A2412;color:var(--gold2)}
 
 /* ===== v4 — هوية جنة: هيدر عائم، أزرار هيرو، إلغاء شرائط الحرف ===== */
 body::before,body::after{display:none!important}
-.hd{margin:10px 10px 0;border-radius:18px;border:1px solid rgba(233,196,111,.20);
+.hdr,.hd{margin:10px 10px 0;border-radius:18px;border:1px solid rgba(233,196,111,.20);
  background:rgba(6,12,26,.84)!important;background-image:none!important;
  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
  box-shadow:0 10px 30px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.08)!important}
-.hd .hd-in{padding:8px 12px!important}
-.hd .ic-btn{width:40px;height:40px;border-radius:12px}
+.hdr .hd-in,.hdr .hdr-in,.hd .hd-in{padding:8px 12px!important}
+.hdr .ic-btn,.hdr button,.hd .ic-btn{min-width:40px;height:40px;border-radius:12px}
 .hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px auto 0;position:relative;z-index:3}
 .hbtn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;
  font-family:inherit;font-weight:800;font-size:1.04rem;line-height:1;text-decoration:none;border:1px solid transparent;
