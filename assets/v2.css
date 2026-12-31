@@ -442,3 +442,14 @@ body::before,body::after{display:none!important}
  .hero-search input::placeholder{color:#6b7a92!important}
  .hero-search .go{flex:0 0 auto;width:44px;height:44px;border-radius:999px!important;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#f7dc90,#c9a24a)!important;color:#0d1730!important;border:0!important}
 }
+
+/* v4.8 — نفس ترتيب العناصر في كل المقاسات: أقسام بعد «ابدأ من هنا»، وبعدهم الشريط والمواقيت والمسبحة */
+body{display:flex!important;flex-direction:column!important}
+#hdr{order:1}
+.hero{order:2}
+.hero-search{order:3}
+.sh-strip{order:4}
+#sections{order:5}
+.jn-strip-wrap{order:6}
+#jnTasbih{order:7}
+.jn-foot{order:8}
