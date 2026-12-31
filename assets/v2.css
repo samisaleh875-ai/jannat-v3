@@ -412,3 +412,12 @@ body::before,body::after{display:none!important}
  .hero-art-l{width:100%!important;max-width:100%!important;object-position:center 42%!important}
  .hero-art-r{display:none!important}
 }
+
+/* v4.6d — أيقونات «ابدأ من هنا» أكبر وأوضح */
+.sh-item svg{width:28px!important;height:28px!important;color:#e9c46f!important;opacity:1!important;stroke-width:1.7}
+.sh-item b{color:#ffeec0!important;font-size:.92rem!important}
+.sh-item{background:linear-gradient(150deg,rgba(23,43,76,.92),rgba(9,16,32,.95))!important;border:1px solid rgba(233,196,111,.28)!important}
+.sh-item:hover{border-color:rgba(233,196,111,.6)!important}
+@media(max-width:559px){
+ #sections .sh-item svg{width:26px!important;height:26px!important}
+}
