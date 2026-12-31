@@ -153,3 +153,22 @@ html[data-theme="dark"] .pill.soon{background:#2A2412;color:var(--gold2)}
 .hide{display:none!important}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== v4 — هوية جنة: هيدر عائم، أزرار هيرو، إلغاء شرائط الحرف ===== */
+body::before,body::after{display:none!important}
+.hd{margin:10px 10px 0;border-radius:18px;border:1px solid rgba(233,196,111,.20);
+ background:rgba(6,12,26,.84)!important;background-image:none!important;
+ -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+ box-shadow:0 10px 30px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.08)!important}
+.hd .hd-in{padding:8px 12px!important}
+.hd .ic-btn{width:40px;height:40px;border-radius:12px}
+.hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px auto 0;position:relative;z-index:3}
+.hbtn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;
+ font-family:inherit;font-weight:800;font-size:1.04rem;line-height:1;text-decoration:none;border:1px solid transparent;
+ transition:transform .15s ease,box-shadow .2s ease}
+.hbtn-p{background:linear-gradient(160deg,#f7dc90,#c9a24a);color:#1b1200;
+ box-shadow:0 14px 28px -14px rgba(233,196,111,.7),inset 0 1px 0 rgba(255,255,255,.55)}
+.hbtn-s{background:rgba(233,196,111,.10);color:#ffeec0;border-color:rgba(233,196,111,.45)}
+.hbtn:hover{transform:translateY(-1px)}
+@media(max-width:559px){.hero-copy{padding-bottom:132px!important}.hero-cta{gap:8px;margin-top:12px}.hbtn{min-height:46px;padding:0 18px;font-size:.98rem}}
+@media(min-width:760px){.hero-copy{padding-bottom:110px!important}}
