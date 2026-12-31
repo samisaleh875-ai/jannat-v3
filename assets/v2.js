@@ -35,8 +35,13 @@
 
   var GATES = [];
   var HOME = (function () {
-    var p = location.pathname, k = "/", i = p.indexOf(k);
-    return i > -1 ? p.slice(0, i + k.length) : "/";
+    try {
+      var s = document.currentScript && document.currentScript.src || "";
+      var m = s.match(/^(.*)\/assets\/v2\.js/);
+      if (m && m[1]) return m[1] + "/";
+    } catch (e) {}
+    var p = location.pathname.replace(/\/[^\/]*$/, "/");
+    return p || "/";
   })();
   function href(u) { return !u ? u : (u.charAt(0) === "/" ? u : HOME + u); }
 
