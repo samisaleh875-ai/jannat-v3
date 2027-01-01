@@ -18,9 +18,27 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # هذه المعاينة اتوقفت: كل المسارات بتحوّل ٣٠١/فوري على /preview/ الرسمية.
+      # السبب: كان فيه معايدتين شغالين في نفس الوقت وواحدة منهم بنسخة قديمة من الاسم.
+      - name: مساحة تحويل واحدة
+        run: |
+          set -euo pipefail
+          mkdir -p _redirect
+          cat > _redirect/index.html <<'HTML'
+          <!doctype html><html lang="ar" dir="rtl"><head>
+          <meta charset="utf-8">
+          <title>المعاينة اتقالت لـ/preview/</title>
+          <link rel="canonical" href="https://samisaleh875-ai.github.io/preview/">
+          <meta http-equiv="refresh" content="0; url=https://samisaleh875-ai.github.io/preview/">
+          <meta name="robots" content="noindex">
+          <script>location.replace("https://samisaleh875-ai.github.io/preview/"+location.search+location.hash)</script>
+          </head><body><p>المعاينة الرسمية بقت على <a href="https://samisaleh875-ai.github.io/preview/">/preview/</a>.</p></body></html>
+          HTML
+          cp _redirect/index.html _redirect/404.html
+          echo "المعاينة بقت تحويل على /preview/"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _redirect
       - id: deployment
         uses: actions/deploy-pages@v4
